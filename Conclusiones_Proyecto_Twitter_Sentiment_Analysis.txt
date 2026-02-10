@@ -1,8 +1,16 @@
 ================================================================================
-                    CONCLUSIONES DEL PROYECTO DE ANÁLISIS DE SENTIMIENTOS
-                              TWITTER SENTIMENT ANALYSIS
-                           Módulo 3 - Raquel Martín Esbec
+              CONCLUSIONES DEL PROYECTO DE ANÁLISIS DE SENTIMIENTOS
+                    TWITTER SENTIMENT ANALYSIS
+                      - Raquel Martín Esbec
 ================================================================================
+
+AVISO: USO EXPERIMENTAL Y FORMATIVO
+Este análisis se ha realizado con fines experimentales y formativos. Los
+resultados NO se utilizarán en producción; se emplean únicamente para
+practicar con modelos y variables de NLP y como banco de pruebas para la
+aplicación `Luz` desarrollada por la autora. El objetivo es servir como
+entorno de experimentación y aprendizaje, permitiendo realizar pruebas y
+mejoras futuras sin implicar uso productivo de los resultados.
 
 RESUMEN EJECUTIVO:
 Este documento presenta las conclusiones del proyecto de análisis de sentimientos 
@@ -251,8 +259,17 @@ El RandomForest emergió como el modelo más efectivo, demostrando capacidad
 para capturar patrones emocionales reales del texto con alta precisión y 
 interpretabilidad transparente.
 
+
+ADICIONAL — USO COMO EXPERIMENTACIÓN Y FORMACIÓN:
+Este análisis de datos se ha realizado con fines experimentales y formativos.
+Los resultados NO se utilizarán en producción; se emplean únicamente para
+practicar con modelos y variables de NLP, y para servir de banco de pruebas
+en la aplicación `Luz` que he desarrollado. En resumen, el proyecto es un
+ejercicio de experimentación y formación para poder realizar pruebas y
+mejoras futuras sin implicar uso productivo de los resultados.
+
 ================================================================================
 FECHA DE ANÁLISIS: Enero 2026
 ANALISTA: Raquel Martín Esbec
-PROYECTO: Módulo 3 - Análisis de Sentimientos en Twitter - Kaggle
+PROYECTO:  - Análisis de Sentimientos en Twitter - Kaggle
 ================================================================================
